@@ -1,4 +1,4 @@
-# BizManager — Nền Tảng Quản Lý Doanh Nghiệp Thông Minh & Hiện Đại
+# BizManager — Nền Tảng Quản Lý Doanh Nghiệp 
 
 BizManager là một hệ thống quản lý bán hàng và vận hành doanh nghiệp toàn diện, được thiết kế theo phong cách tối giản (Minimalism), hiện đại (Modern) và chuyên nghiệp (Professional). Giao diện tối ưu hóa khoảng trắng, sử dụng cấu trúc thẻ (Card UI) và hiệu ứng chuyển động mượt mà mang lại trải nghiệm làm việc tốt nhất cho người quản lý và nhân viên trong thời gian dài.
 
